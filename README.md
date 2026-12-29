@@ -4,8 +4,8 @@ I’m a software developer at Cognizant. I build web and mobile applications wit
 
 ### Selected projects
 
-- [Job Portal Backend](https://github.com/hprasath2306/Job_App_Backend) — Three Spring Boot services for jobs, companies and reviews, with PostgreSQL, OpenFeign and RabbitMQ.
-- [College Symposium Website](https://github.com/hprasath2306/College-event-website) — Event registration and an organizer dashboard built with React, Express and PostgreSQL.
+- [Job Portal Backend](https://github.com/hprasath2306/Job_App_Backend) - Three Spring Boot services for jobs, companies and reviews, with PostgreSQL, OpenFeign and RabbitMQ.
+- [College Symposium Website](https://github.com/hprasath2306/College-event-website) - Event registration and an organizer dashboard built with React, Express and PostgreSQL.
 
 ### Certification
 
