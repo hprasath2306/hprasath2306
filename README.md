@@ -1,15 +1,19 @@
-Hi, I am Hariprasath S
-====================================================================================================================================
+# Hi, I’m Hariprasath S
 
-Software Developer
--------------------------------
+I’m a software developer at Cognizant. I build web and mobile applications with Java, Spring Boot, React and TypeScript. I’m especially interested in how services communicate and how loading decisions affect the user experience.
 
-I've been coding from 2021. I started with app development, but have really found a passion for web development...
+### Selected projects
 
-* 🌍  I'm based in India
-* 🖥️  See my portfolio at [MyPortfolio](http://hprasath.vercel.app/)
-* ✉️  You can contact me at [hprasathoff@gmail.com](mailto:hprasathoff@gmail.com)
-* 🤝  I'm open to collaborating on Projects related to software development.
+- [Job Portal Backend](https://github.com/hprasath2306/Job_App_Backend) — Three Spring Boot services for jobs, companies and reviews, with PostgreSQL, OpenFeign and RabbitMQ.
+- [College Symposium Website](https://github.com/hprasath2306/College-event-website) — Event registration and an organizer dashboard built with React, Express and PostgreSQL.
+
+### Certification
+
+[Claude Certified Architect - Foundations](https://www.credly.com/badges/260adcbf-0d81-43ea-99b6-06285372740b/public_url) · Anthropic · Jul 2026 – Jul 2027
+
+### Connect
+
+I’m based in India and open to collaborating on software projects. [LinkedIn](https://www.linkedin.com/in/hprasath935/) · [Email](mailto:hprasathoff@gmail.com)
 
 ### Skills 
 <p align="left">
